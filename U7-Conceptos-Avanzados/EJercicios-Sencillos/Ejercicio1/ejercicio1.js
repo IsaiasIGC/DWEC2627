@@ -32,7 +32,7 @@ function comprobarCookie() {
     let usuario = getCookie("usuario");
 
     if (usuario != "") {
-        document.getElementById("contenido").innerHTML =
+        document.getElementById("contenido").textContent =
             "¡Bienvenido de nuevo, " + usuario + "!";
     } else {
         document.getElementById("guardar").addEventListener("click", function() {
@@ -41,7 +41,8 @@ function comprobarCookie() {
             if (nombre != "") {
                 setCookie("usuario", nombre, 7);
 
-                document.getElementById("contenido").innerHTML = "¡Bienvenido, " + nombre + "!";
+                document.getElementById("contenido").textContent =
+                    "¡Bienvenido, " + nombre + "!";
             }
         });
     }
