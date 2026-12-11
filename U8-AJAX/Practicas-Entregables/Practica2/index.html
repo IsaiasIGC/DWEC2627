@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="p2.js" defer></script>
+    <title>Práctica 2 - Consulta de productos</title>
+</head>
+<body>
+    <header>
+        <h1>Consulta y envío de productos</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Buscar producto</h2>
+            <label for="idProducto">ID del producto:</label>
+            <input type="number" id="idProducto" min="1">
+            <button id="btnBuscar">Buscar producto</button>
+        </section>
+
+        <section>
+            <h2>Datos del producto</h2>
+            <p id="id"></p>
+            <p id="titulo"></p>
+            <p id="precio"></p>
+        </section>
+
+        <section>
+            <h2>Respuesta del POST tras enviar el producto</h2>
+            <p id="respuesta"></p>
+        </section>
+
+        <section>
+            <h2>Estado de la operación</h2>
+            <p id="estado"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="../index.html">Volver a las prácticas</a></p>
+    </footer>
+</body>
+</html>
