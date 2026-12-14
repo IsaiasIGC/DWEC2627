@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="ej2.js" defer></script>
+    <title>Ejercicio 2 - Control de velocidad de vídeo</title>
+</head>
+<body>
+    <header>
+        <h1>Control de velocidad de vídeo</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Reproductor de vídeo</h2>
+
+            <video id="video" controls>
+                <source src="assets/video.mp4" type="video/mp4">
+                Tu navegador no puede reproducir este vídeo.
+            </video>
+
+            <p>
+                <label for="velocidad">Velocidad de reproducción:</label>
+                <select id="velocidad">
+                    <option value="0.5">0.5x</option>
+                    <option value="1" selected>1x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="2">2x</option>
+                </select>
+            </p>
+        </section>
+
+        <p><a href="../index.html">Volver a los ejercicios</a></p>
+    </main>
+
+    <footer>
+        <p>2º DAW - Desarrollo Web en Entorno Cliente</p>
+    </footer>
+</body>
+</html>
